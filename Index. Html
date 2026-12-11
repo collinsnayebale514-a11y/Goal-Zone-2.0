@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GOAL ZONE | Football World</title>
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:Arial,sans-serif;
+background:#080808;
+color:white;
+}
+
+header{
+background:linear-gradient(120deg,#000,#8b0000,#ff1010);
+padding:30px 15px;
+text-align:center;
+}
+
+header h1{
+font-size:38px;
+color:white;
+letter-spacing:3px;
+}
+
+header p{color:#ffd700;margin-top:8px}
+
+nav{
+background:#151515;
+padding:15px 5px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:10;
+border-bottom:2px solid red;
+}
+
+nav a{
+display:inline-block;
+color:white;
+text-decoration:none;
+padding:9px;
+font-size:13px;
+font-weight:bold;
+}
+
+nav a:hover{color:red}
+
+.hero{
+padding:65px 15px;
+text-align:center;
+background:linear-gradient(120deg,#160000,#400000,#080808);
+}
+
+.hero h2{
+font-size:32px;
+color:#ff2020;
+margin-bottom:15px;
+}
+
+.hero p{line-height:1.8}
+
+.button{
+display:inline-block;
+background:#e60000;
+color:white;
+padding:13px 22px;
+border-radius:7px;
+text-decoration:none;
+margin-top:15px;
+font-weight:bold;
+}
+
+.button:hover{background:#ffd700;color:black}
+
+.container{padding:18px}
+
+.title{
+margin:30px 0 15px;
+padding:12px;
+background:linear-gradient(90deg,#b00000,#1b0000);
+border-left:5px solid #ffd700;
+font-size:21px;
+}
+
+.card{
+background:linear-gradient(145deg,#191919,#090909);
+padding:20px;
+border:1px solid #444;
+border-radius:12px;
+margin-bottom:15px;
+box-shadow:0 4px 12px #000;
+}
+
+.card h3{color:#ff3333;margin-bottom:12px}
+
+.card p{line-height:1.7;color:#ddd}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:12px;
+}
+
+.box{
+background:#171717;
+padding:20px 10px;
+text-align:center;
+border-radius:10px;
+border-bottom:3px solid #e60000;
+}
+
+.gold{color:#ffd700}
+.green{color:#00ff88}
+.blue{color:#38aaff}
+.red{color:#ff3333}
+
+input{
+width:100%;
+padding:14px;
+border-radius:8px;
+border:none;
+margin:10px 0;
+}
+
+footer{
+background:#151515;
+text-align:center;
+padding:30px 10px;
+border-top:3px solid red;
+color:#aaa;
+line-height:2;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>⚽ GOAL ZONE</h1>
+<p>THE HOME OF WORLD FOOTBALL 🌍</p>
+</header>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#scores">LIVE SCORES</a>
+<a href="#fixtures">FIXTURES</a>
+<a href="#news">NEWS</a>
+<a href="#transfers">TRANSFERS</a>
+<a href="#leagues">LEAGUES</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>WELCOME TO GOAL ZONE</h2>
+<p>Experience the beautiful game like never before.</p>
+<p>Football News • Live Scores • Transfers • Fixtures</p>
+<a href="#scores" class="button">EXPLORE NOW ⚽</a>
+</section>
+
+<div class="container">
+
+<h2 class="title" id="scores">🔴 LIVE FOOTBALL SCORES</h2>
+<div class="card">
+<h3 class="green">LIVE MATCH CENTRE</h3>
+<p>Follow football matches and their latest scores.</p>
+<a class="button" href="https://www.espn.com/soccer/scoreboard" target="_blank">CHECK LIVE SCORES</a>
+</div>
+
+<h2 class="title" id="fixtures">📅 MATCH FIXTURES</h2>
+<div class="card">
+<h3 class="gold">UPCOMING MATCHES</h3>
+<p>Discover today's matches and upcoming football fixtures.</p>
+<a class="button" href="https://www.espn.com/soccer/scoreboard" target="_blank">VIEW FIXTURES</a>
+</div>
+
+<h2 class="title" id="news">📰 FOOTBALL NEWS</h2>
+<div class="card">
+<h3 class="red">LATEST FOOTBALL NEWS</h3>
+<p>Get the latest football headlines, match reports and breaking stories.</p>
+<a class="button" href="https://www.bbc.com/sport/football" target="_blank">READ NEWS</a>
+</div>
+
+<h2 class="title" id="transfers">🔄 TRANSFER CENTRE</h2>
+<div class="card">
+<h3 class="gold">TRANSFER UPDATES</h3>
+<p>Follow player transfers, rumours and official club announcements.</p>
+<a class="button" href="https://www.skysports.com/football/transfer-news" target="_blank">TRANSFER NEWS</a>
+</div>
+
+<h2 class="title" id="leagues">🏆 FOOTBALL LEAGUES</h2>
+<div class="grid">
+<div class="box">🏴<br>Premier League</div>
+<div class="box">🇪🇸<br>La Liga</div>
+<div class="box">🇩🇪<br>Bundesliga</div>
+<div class="box">🇮🇹<br>Serie A</div>
+<div class="box">🇫🇷<br>Ligue 1</div>
+<div class="box">🏆<br>Champions League</div>
+</div>
+
+<h2 class="title">🌟 TOP FOOTBALL STARS</h2>
+<div class="grid">
+<div class="box">🇵🇹<br>Cristiano Ronaldo</div>
+<div class="box">🇦🇷<br>Lionel Messi</div>
+<div class="box">🇧🇷<br>Neymar Jr</div>
+<div class="box">🇫🇷<br>Mbappé</div>
+<div class="box">🇳🇴<br>Haaland</div>
+<div class="box">🏴<br>Jude Bellingham</div>
+</div>
+
+<h2 class="title">📺 FOOTBALL HIGHLIGHTS</h2>
+<div class="card">
+<h3 class="blue">WATCH FOOTBALL VIDEOS</h3>
+<p>Find official match highlights and football videos.</p>
+<a class="button" href="https://www.youtube.com/@UEFA" target="_blank">WATCH HIGHLIGHTS</a>
+</div>
+
+<h2 class="title">🌍 FOOTBALL WORLD</h2>
+<div class="card">
+<h3 class="gold">FOOTBALL NEVER STOPS!</h3>
+<p>Stay connected to the biggest football competitions around the world.</p>
+<a class="button" href="https://www.fifa.com" target="_blank">EXPLORE FIFA</a>
+</div>
+
+</div>
+
+<footer>
+<h2 style="color:red">⚽ GOAL ZONE</h2>
+<p>YOUR FOOTBALL. YOUR PASSION. YOUR WORLD.</p>
+<p>© 2026 GOAL ZONE</p>
+<p class="gold">POWERED BY FOOTBALL FANS</p>
+</footer>
+
+</body>
+</html>
